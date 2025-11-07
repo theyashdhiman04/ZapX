@@ -51,3 +51,5 @@ namespace ZapX.Api
         }
     }
 }
+
+// TODO: optimize logging and middleware for performance
