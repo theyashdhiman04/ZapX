@@ -53,3 +53,5 @@ The default queue name is `zapx_queue` (see `zapx-shared/Configurations.cs`).
 ### License
 
 This project is licensed under the MIT License – see `LICENSE` for full text.
+
+Additional API usage examples will be documented here.
