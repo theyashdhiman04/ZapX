@@ -7,3 +7,5 @@ namespace ZapX.Shared
         public static string QueueName => "zapx_queue";
     }
 }
+
+        // TODO: extend for real-time notification channels
