@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
 using Newtonsoft.Json;
 using System;
 using System.Dynamic;
@@ -15,7 +15,7 @@ namespace ZapX.Api.Controllers
             respone.HostName = Environment.MachineName;
             respone.LocalIpAddress = Request.HttpContext.Connection.LocalIpAddress.ToString();
             respone.RemoteIpAddress = Request.HttpContext.Connection.RemoteIpAddress.ToString();
-            respone.RequestHeaders = Request.HttpContext.Request.Headers;
+            respone.RequestHeaders = null;
             respone.EnvVars = Environment.GetEnvironmentVariables();
             return JsonConvert.SerializeObject(respone);
         }
