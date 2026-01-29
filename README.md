@@ -6,7 +6,7 @@ ZapX is a focused message queue processing system built with .NET 5 and RabbitMQ
 
 ### Overview
 
-ZapX includes:
+ZapX includes the following components:
 - **ZapX API** (`zapx-api`): ASP.NET Core Web API for queueing messages and inspecting queue state.
 - **ZapX Worker** (`zapx-worker`): Background service that consumes messages from RabbitMQ.
 - **ZapX Shared** (`zapx-shared`): Shared configuration and utilities.
